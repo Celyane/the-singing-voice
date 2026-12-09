@@ -1,25 +1,12 @@
 # The singing voice
 
-Application web installable (PWA) pour apprendre à chanter avec un suivi personnel :
-exercices guidés, accordeur, enregistrements, reviews et théorie.
+Application mobile (Android d'abord) pour apprendre à chanter gratuitement :
+cours théoriques et cours de chant, utilisables hors ligne.
 
-La fiche projet, le plan et le suivi des tâches sont tenus dans Notion.
+Le cahier des charges, les tâches et le suivi sont tenus dans Notion, dans la page du projet
+« The singing voice » (pages « Cahier des charges » et « Tâches et suivi »).
 
 ## État actuel
 
-Squelette de l'appli et page de test du micro (enregistrer 5 secondes puis réécouter),
-pour vérifier que l'enregistrement marche sur un téléphone Android.
-
-## Lancer en local
-
-```bash
-npm install
-npm run dev
-```
-
-Le micro demande une adresse sécurisée : `localhost` sur ordinateur, ou une adresse `https` sur téléphone.
-
-## Technos
-
-- Vite + React + TypeScript
-- Web Audio API et MediaRecorder (intégrés au navigateur)
+Le projet repart de zéro : l'ancien prototype web (Vite) a été retiré.
+Prochaine étape : un projet Expo (React Native, JavaScript) vide, à lancer sur Android depuis Android Studio.
